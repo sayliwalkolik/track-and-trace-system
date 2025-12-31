@@ -1,0 +1,1 @@
+const con = require('../DL/dataBaseConCompany');

@@ -1,0 +1,15 @@
+body {
+    /* background: #1CD8D2;   */
+    /* background: -webkit-linear-gradient(to right, #93EDC7, #1CD8D2);   */
+    /* background: linear-gradient(to right, #93EDC7, #1CD8D2);  */
+}
+
+@keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+  
